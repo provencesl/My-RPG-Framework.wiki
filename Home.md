@@ -2,16 +2,15 @@ My-RPG-Framework 简易架构图：
 
 采用PureMVC类似的MVC架构，利用多种设计模式，消息模式（使用观察者模式，发布/订阅模式）来解耦各个模块。
 
-MVC的
-表现层（View）:游戏画面，UI
-逻辑层（Controller）:数据接口，操作控制，AI
-数据层（Model）:数据保存，图片，声音等
+MVC：
+* 表现层（View）:游戏画面，UI
+* 逻辑层（Controller）:数据接口，操作控制，AI
+* 数据层（Model）:数据保存，图片，声音等
 
 
-
-控制层Command
-视图层Mediator
-模型层Proxy
+* 控制层Command
+* 视图层Mediator
+* 模型层Proxy
 
 通常采用Facade,Mediator,proxy,Command来架构项目。
 由SendNotification交互。
